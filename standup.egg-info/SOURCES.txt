@@ -1,0 +1,7 @@
+setup.py
+standup.py
+standup.egg-info/PKG-INFO
+standup.egg-info/SOURCES.txt
+standup.egg-info/dependency_links.txt
+standup.egg-info/entry_points.txt
+standup.egg-info/top_level.txt
